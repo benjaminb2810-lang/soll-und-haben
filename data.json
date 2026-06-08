@@ -1,0 +1,110 @@
+{
+  "business": {
+    "name": "Soll & Haben Handels- und Dienstleistungs GmbH",
+    "displayName": "Soll & Haben",
+    "tagline": "Buchfuehrung, Handel und kaufmaennische Dienstleistungen in Muenchen",
+    "shortDescription": "Strukturierte Unterstuetzung fuer Unternehmen: Buchfuehrung, laufende kaufmaennische Aufgaben, Verwaltung, Uebersetzungen und organisatorische Dienstleistungen.",
+    "category": "Buchfuehrung / Buchhaltungsservice",
+    "address": {
+      "street": "Pählstr. 9",
+      "postalCode": "81377",
+      "city": "München",
+      "district": "Sendling-Westpark",
+      "country": "Deutschland",
+      "lat": 48.111114,
+      "lng": 11.503962
+    },
+    "phone": "089 71 04 65-0",
+    "fax": "089 71 04 65-25",
+    "register": "HRB 165725, Amtsgericht München",
+    "founded": "2006",
+    "legalNote": "Leistungen im Bereich laufender kaufmaennischer Arbeiten; keine Steuer- oder Rechtsberatung.",
+    "googleMapsEmbed": "https://www.google.com/maps?q=Soll%20%26%20Haben%20Handels-%20und%20Dienstleistungs%20GmbH%2C%20P%C3%A4hlstr.%209%2C%2081377%20M%C3%BCnchen&output=embed",
+    "googleReviewsUrl": "https://www.google.com/maps/search/?api=1&query=Soll%20%26%20Haben%20Handels-%20und%20Dienstleistungs%20GmbH%20P%C3%A4hlstr.%209%2081377%20M%C3%BCnchen"
+  },
+  "services": [
+    {
+      "title": "Buchfuehrung",
+      "text": "Buchen laufender Geschaeftsvorfaelle und kaufmaennische Ordnung fuer Unternehmen, die ihre Unterlagen klar, nachvollziehbar und termintreu fuehren moechten."
+    },
+    {
+      "title": "Verwaltungsleistungen",
+      "text": "Unterstuetzung bei wiederkehrenden Buero- und Verwaltungsaufgaben, Dokumentenstruktur, Ablagen und internen kaufmaennischen Prozessen."
+    },
+    {
+      "title": "Handelsservice",
+      "text": "Oeffentliche Registerdaten nennen Gross- und Einzelhandel mit Waren aller Art, insbesondere IT-Produkte und Bekleidung."
+    },
+    {
+      "title": "Uebersetzungen",
+      "text": "Ergaenzende Sprach- und Dokumentenleistungen fuer Unternehmen, die mit internationalen Kunden, Lieferanten oder Unterlagen arbeiten."
+    },
+    {
+      "title": "Eventorganisation",
+      "text": "Organisation und Durchfuehrung von Veranstaltungen als Teil der eingetragenen Dienstleistungsbreite."
+    },
+    {
+      "title": "Kaufmaennische Entlastung",
+      "text": "Praktische Unterstuetzung fuer kleine und mittlere Unternehmen, wenn Zahlen, Dokumente und Ablaeufe verlaesslich zusammenlaufen sollen."
+    }
+  ],
+  "highlights": [
+    "Adresse in Muenchen-Sendling-Westpark",
+    "Telefonisch ueber 089 71 04 65-0 gelistet",
+    "Buchfuehrung als Branchenfokus",
+    "Registerhistorie seit 2006"
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Kaufmaennische Unterlagen und Taschenrechner auf einem Schreibtisch",
+      "caption": "hier könnten Ihre Bilder sein"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Person arbeitet mit Dokumenten und Stift im Buero",
+      "caption": "hier könnten Ihre Bilder sein"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Professionelles Beratungsgespraech am Konferenztisch",
+      "caption": "hier könnten Ihre Bilder sein"
+    }
+  ],
+  "social": {
+    "status": "Keine eindeutig verifizierten Social-Media-Profile fuer diese Muenchner Firma gefunden.",
+    "suggestedChannels": ["LinkedIn", "Google Unternehmensprofil", "Facebook"]
+  },
+  "review": {
+    "status": "Keine eindeutig einbettbaren Google-Rezensionen gefunden.",
+    "fallbackText": "Oeffentliche Branchenverzeichnisse fuehren derzeit keine Rezensionen. Sobald ein bestaetigtes Google-Unternehmensprofil vorliegt, kann hier ein echtes Bewertungswidget eingebunden werden.",
+    "directoryNote": "Gelbe Seiten und Das Telefonbuch nennen aktuell keine Bewertungen; ratington zeigt 0 Bewertungen."
+  },
+  "sources": [
+    {
+      "name": "Gelbe Seiten",
+      "url": "https://www.gelbeseiten.de/gsbiz/2c4790d2-2f7d-4328-9d27-708f48ff7ea0",
+      "usedFor": "Adresse, Kategorie Buchfuehrung, Telefon, Fax und Bewertungshinweis"
+    },
+    {
+      "name": "Das Telefonbuch",
+      "url": "https://adresse.dastelefonbuch.de/M%C3%BCnchen/1-Buchf%C3%BChrung-Soll-Haben-Handels-und-Dienstleistungs-GmbH-M%C3%BCnchen-P%C3%A4hlstr.html",
+      "usedFor": "Adressabgleich, Telefon, Fax und Koordinaten"
+    },
+    {
+      "name": "Webvalid",
+      "url": "https://www.webvalid.de/company/Soll%2B%26%2BHaben%2BGmbH%2C%2BM%C3%BCnchen/HRB%2B165725",
+      "usedFor": "Registerdaten, Gruendung, Unternehmensgegenstand und Historie"
+    },
+    {
+      "name": "ratington",
+      "url": "https://ratington.de/unternehmen/soll-haben-handels-und-dienstleistungs-gmbh",
+      "usedFor": "Bewertungshinweis und Telefonnummernabgleich"
+    },
+    {
+      "name": "Unsplash",
+      "url": "https://unsplash.com/license",
+      "usedFor": "Frei nutzbare Beispielbilder"
+    }
+  ]
+}
